@@ -3,7 +3,7 @@
 
 # Fluxo de contato entre cliente e fotógrafo na sessão.
 
-# Diagrama de Feedback do cliente em relação ao fotógrafo
+# Diagrama de Feedback do cliente-fotógrafo
 ![](https://github.com/JuanLiraEst/Flash/blob/main/imagens/Fluxograma%20Feedback.png)
 
 # Diagrama de análise dos requerimentos básicos para determinada sessão.
