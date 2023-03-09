@@ -20,7 +20,7 @@
       %230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
     </td>
     <td>
-      <a href="https://www.linkedin.com/in/pedro-henrique-b-l-barbieri-956296200/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn- 
+      <a href="https://www.linkedin.com/in/juan-lira-1997b2222/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn- 
       %230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
     </td>
     <td>
