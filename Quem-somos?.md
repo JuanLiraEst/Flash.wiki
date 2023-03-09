@@ -41,5 +41,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac massa lacinia
 </p>
 <h2>Pedro H Barbieri</h2>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac massa lacinia, finibus nibh nec, dictum augue. In sed vestibulum magna. Praesent semper gravida augue, non faucibus enim dignissim in. Sed ac urna ut tortor aliquet bibendum eu eget quam. Maecenas rhoncus ipsum ac lacus ullamcorper, in aliquet mi suscipit. Nunc eget pulvinar massa. Pellentesque eu ligula justo. Fusce eu ultrices nunc, id luctus arcu.
+Estudante de Ciência da Computação na FEI, trabalhando como Software Engineer atualmente na empresa SPI, sempre gostei de tecnologia e por isso quis aos meus 17 anos dar uma passo a mais para entender mais a fundo sobre a criação e o que está por traz da criação daquilo que gosto tanto, sou uma pessoa que gosta de inovação e de participar do processo completo da criação de um Software.
 </p>
