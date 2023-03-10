@@ -1,9 +1,9 @@
 
 <table align="center">
   <tr>
-    <th>Henrique Costa</th>
-    <th>Juan Lira</th>
-    <th>Pedro H Barbieri</th>
+    <th align="center">Henrique Costa</th>
+    <th align="center">Juan Lira</th>
+    <th align="center">Pedro H Barbieri</th>
   </tr>
   <tr>
     <td>IMAGEM</td>
@@ -15,19 +15,19 @@
     </td>
   </tr>
   <tr>
-    <td>RA: 22.121.028-9</td>
-    <td>RA: 22.121.033-9</td>
-    <td>RA: 22.121.037-0</td>
+    <td align="center">RA: 22.121.028-9</td>
+    <td align="center">RA: 22.121.033-9</td>
+    <td align="center">RA: 22.121.037-0</td>
   </tr>
   <tr>
-    <td>
+    <td align="center">
+<a href="https://www.linkedin.com/in/henrique-costa20/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+    </td>
+    <td align="center">
 <a href="https://www.linkedin.com/in/juan-lira-1997b2222/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
     </td>
-    <td>
-<a href="https://www.linkedin.com/in/juan-lira-1997b2222/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-    </td>
-    <td>
-<a href="https://www.linkedin.com/in/juan-lira-1997b2222/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+    <td align="center">
+<a href="https://www.linkedin.com/in/pedro-henrique-b-l-barbieri-956296200/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
     </td>
   </tr>
 </table>
@@ -39,7 +39,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac massa lacinia
 </p>
 <h2>Juan Lira</h2>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac massa lacinia, finibus nibh nec, dictum augue. In sed vestibulum magna. Praesent semper gravida augue, non faucibus enim dignissim in. Sed ac urna ut tortor aliquet bibendum eu eget quam. Maecenas rhoncus ipsum ac lacus ullamcorper, in aliquet mi suscipit. Nunc eget pulvinar massa. Pellentesque eu ligula justo. Fusce eu ultrices nunc, id luctus arcu.
+Estagiário em TI e Pós-Vendas na Mercedes-Benz do Brasil. Trabalhando atualmente com gestão de acessos, suporte e softwares da Power Platform, como o PowerApps, ferramenta de desenvolvimento low code. Fora do estágio, tento aprimorar meu desenvolvimento web, uma das vertentes da ciência da computação que me chama bastante atenção. A criatividade me ajuda a solucionar muitos dos meus problemas, e talvez por isso eu goste tanto de desenvolvimento front-end. Atualmente no 5º semestre de Ciência da Computação da FEI
 </p>
 <h2>Pedro H Barbieri</h2>
 <p>
