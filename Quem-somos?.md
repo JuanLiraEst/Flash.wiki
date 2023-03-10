@@ -6,7 +6,7 @@
   </tr>
   <tr>
     <td>IMAGEM</td>
-    <td>IMAGEM</td>
+    <td>IMAGEM![Juan](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/perfil-juan.jpg)</td>
     <td>IMAGEM</td>
   </tr>
   <tr>
