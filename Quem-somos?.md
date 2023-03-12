@@ -8,10 +8,10 @@
   <tr>
     <td>IMAGEM</td>
     <td>
-      <img src = 'https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/perfil-juan.jpg' height = 300><img>
+      <img src = 'https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/fotos%20de%20perfil/perfil-juan.jpg' height = 300><img>
     </td>
     <td>
-      <img src = 'https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/perfil-pedro.jpg' height = 300><img>
+      <img src = 'https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/fotos%20de%20perfil/perfil-pedro.jpg' height = 300><img>
     </td>
   </tr>
   <tr>
