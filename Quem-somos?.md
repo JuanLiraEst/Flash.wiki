@@ -37,7 +37,7 @@
 ---
 <h2>Henrique Costa</h2>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac massa lacinia, finibus nibh nec, dictum augue. In sed vestibulum magna. Praesent semper gravida augue, non faucibus enim dignissim in. Sed ac urna ut tortor aliquet bibendum eu eget quam. Maecenas rhoncus ipsum ac lacus ullamcorper, in aliquet mi suscipit. Nunc eget pulvinar massa. Pellentesque eu ligula justo. Fusce eu ultrices nunc, id luctus arcu.
+Consultor em SAP ABAP atualmente trabalhando na Wipro do Brasil em vários projetos como Vale, Claro, Itaú e outros. Trabalho em análise, desenvolvimento e ampliação do ERP da SAP com base no requerimento do cliente, como geração de SAP Smartforms, Workflows, Module Pool, Enhancement Points e entre outros, atualmente buscando certificação em SAP BTP e no banco de dados SAP S/4 HANA Cloud. Cursando Ciência da Computação no Centro Universitário FEI no 5º ciclo (3º ano).
 </p>
 <h2>Juan Lira</h2>
 <p>
