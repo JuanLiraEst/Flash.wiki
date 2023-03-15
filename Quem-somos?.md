@@ -6,7 +6,9 @@
     <th align="center">Pedro H Barbieri</th>
   </tr>
   <tr>
-    <td>IMAGEM</td>
+    <td>
+      <img src = 'https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/fotos%20de%20perfil/perfil-henrique.jpg' height = 300><img>
+    </td>
     <td>
       <img src = 'https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/fotos%20de%20perfil/perfil-juan.jpg' height = 300><img>
     </td>
