@@ -1,5 +1,5 @@
-# Contato entre cliente e fotógrafo.
-![Contato cliente](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Esquema%20Cliente-Fot%C3%B3grafo.png)
+# Agendamento da sessão.
+![Fluxograma do Agendamento da Sessão](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Agendamento%20da%20sess%C3%A3o.png)
 <br>Feito por Henrique Costa
 
 # Cliente escolhe seu fotógrafo
