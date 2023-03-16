@@ -6,8 +6,8 @@
 ![Segundo Contato](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Fluxo%20Segundo%20Contato.png)
 <br>Feito por Henrique Costa
 
-# Diagrama de análise dos requerimentos básicos para determinada sessão.
-![Requisitos](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Fluxograma%20Requisitos.png)
+# Cliente escolhe seu fotógrafo
+![cliente escolhe fotógrafo](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/cliente%20escolhe%20fot%C3%B3grafo.png)
 <br>Feito por Juan Lira
 
 # Diagrama de Feedback do cliente-fotógrafo
