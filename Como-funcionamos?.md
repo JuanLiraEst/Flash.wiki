@@ -1,9 +1,5 @@
-# Primeiro contato entre cliente e fotógrafo.
-![Primeiro Contato](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Fluxo%20Primeiro%20Contato.png)
-<br>Feito por Henrique Costa
-
-# Segundo contato entre cliente e fotógrafo na sessão.
-![Segundo Contato](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Fluxo%20Segundo%20Contato.png)
+# Contato entre cliente e fotógrafo.
+![Contato cliente](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Esquema%20Cliente-Fot%C3%B3grafo.png)
 <br>Feito por Henrique Costa
 
 # Cliente escolhe seu fotógrafo
