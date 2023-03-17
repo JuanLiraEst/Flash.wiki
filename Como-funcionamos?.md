@@ -3,7 +3,7 @@
 <br>Feito por Henrique Costa
 
 # Cliente escolhe seu fotógrafo
-![cliente escolhe fotógrafo](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/cliente%20escolhe%20fot%C3%B3grafo.png)
+![escolhe fotógrafo](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/escolhe%20fot%C3%B3grafo.png)
 <br>Feito por Juan Lira
 
 # Feedback do cliente-fotógrafo
