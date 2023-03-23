@@ -11,6 +11,6 @@
 ***
 
 # Feedback do cliente-fotógrafo
-![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Fluxograma%20Feedback.png)
+![Feedback](https://github.com/JuanLiraEst/Flash/blob/main/imagens/Feedback%20Fluxograma.jpg?raw=true)
 <br>Feito por Pedro H Barbieri
 
