@@ -1,1 +1,0 @@
-![Oferecemos](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/o%20que%20oferecemos.png)
