@@ -7,4 +7,4 @@
 ➡️ 📝 <a href="https://github.com/JuanLiraEst/Flash/wiki/Quem-somos%3F">**Quem somos**</a>
 ***
 ### Transformação Digital
-➡️ 📱 <a href="https://github.com/JuanLiraEst/Flash/wiki/Cliente-Busca-Fot%C3%B3grafo">Cliente Busca Fotógrafo</a><br>
+➡️ 📱 <a href="https://github.com/JuanLiraEst/Flash/wiki/Cliente-Busca-Fot%C3%B3grafo">Protótipos em Telas</a><br>
