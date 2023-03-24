@@ -4,8 +4,8 @@
 
 ***
 
-# Agendamento da sessão.
-![Fluxograma do Agendamento da Sessão](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Agendamento%20da%20sess%C3%A3o.png)
+# Candidatura do fotógrafo.
+![Candidatura fotógrafo](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Candidatura.png)
 <br>Feito por Henrique Costa
 
 ***
