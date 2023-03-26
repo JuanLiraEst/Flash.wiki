@@ -4,8 +4,8 @@
 
 ***
 
-# Cliente escolhe seu fotógrafo
-![escolhe fotógrafo](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/escolhe%20fot%C3%B3grafo.png)
+# Agendamento da sessão
+![Agendamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/agendaSessao.png)
 <br>Feito por Juan Lira
 
 ***
