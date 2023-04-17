@@ -20,3 +20,9 @@
 ![Feedback](https://github.com/JuanLiraEst/Flash/blob/main/imagens/Feedback%20Fluxograma.jpg?raw=true)
 <br>Feito por Pedro H Barbieri
 
+***
+
+# Pagamento da sessão
+![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Fluxograma-pagamento.jpg)
+<br>Feito por Pedro H Barbieri
+
