@@ -11,4 +11,6 @@ _Feito por Henrique Costa_<br><br>
 ![Cancela_Cliente_1](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela1.png)
 ![Cancela_Cliente_2](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela2.png)
 ![Cancela_Cliente_3](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela3.png)<br>
+Visão do fotógrafo sob o cancelamento do cliente:
+![Cancela_Cliente_Fotografo](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela_fotografo.png)<br>
 **Processo de cancelamento vindo do fotógrafo:**
