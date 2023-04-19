@@ -1,5 +1,14 @@
 # Agendamento da Sessão
 Referente a todo o processo de agendamento de sessão, onde o cliente procura o fotógrafo<br>
-Feito por Juan Lira
+Feito por Juan Lira<br>
 ![Agendamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento1.png)
 ![agendamento 2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento2.png)
+
+# Cancelamento de Sessão
+Trata-se do processo de cancelamento da visão por ambas as partes.<br>
+_Feito por Henrique Costa_<br><br>
+**Processo de cancelamento vindo do cliente:**
+![Cancela_Cliente_1](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela1.png)
+![Cancela_Cliente_2](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela2.png)
+![Cancela_Cliente_3](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela3.png)<br>
+**Processo de cancelamento vindo do fotógrafo:**
