@@ -14,3 +14,8 @@ _Feito por Henrique Costa_<br><br>
 Visão do fotógrafo sob o cancelamento do cliente:
 ![Cancela_Cliente_Fotografo](https://github.com/JuanLiraEst/Flash/blob/main/imagens/telas/cancela_fotografo.png)<br>
 **Processo de cancelamento vindo do fotógrafo:**
+
+# Feedback da Sessão
+Todo o processo de feedbaack da sessão, onde tanto o cliente quanto o fotógrafo podem avaliar<br>
+Feito por Pedro Henrique Barbieri<br>
+![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/feedback.png)
