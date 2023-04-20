@@ -11,5 +11,6 @@
 
 ***
 ### Casos de Uso
-➡️ ✏️<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Casos-de-Uso">Diagrama</a>
-➡️ 📝<a href="https://github.com/JuanLiraEst/Flash/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso">Especificações</a>
+➡️ ✏️<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Casos-de-Uso">**Diagrama**</a><br>
+➡️ 📝<a href="https://github.com/JuanLiraEst/Flash/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso">**Especificações**</a><br>
+***
