@@ -1,1 +1,1 @@
-![Diagrama de Casos de Uso](https://github.com/JuanLiraEst/Flash/blob/main/imagens/Modelo%20de%20Caso%20de%20Uso.png)
+![Diagrama de Casos de Uso](https://github.com/JuanLiraEst/Flash/blob/main/imagens/Modelo%20de%20Caso%20de%20Uso_novo.png)
