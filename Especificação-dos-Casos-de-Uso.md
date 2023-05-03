@@ -38,3 +38,18 @@ _Feito por Henrique Costa_
 ```
 
 ```
+
+# CSU005 - Feedback
+_Feito por Pedro Henrique B L Barbieri_
+### Fluxo principal
+```
+1. Sistema envia um feedback para a sessão
+2. Ator avalia a sessão
+3. Sistema guarda o feedback do Ator no banco de dados
+4. Sistema calcula e forma a nota de avaliação do Ator
+```
+### Fluxo alternativo
+```
+1. Ator rejeita e não faz o feedback da sessão
+2. Sistema não forma a nota de avaliação
+```
