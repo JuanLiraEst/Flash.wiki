@@ -13,7 +13,12 @@ _Feito por Henrique Costa_
 2.2. Sistema exibe uma mensagem de erro para o ator dizendo que as informações estão inconsistentes;
 2.3. Sistema retorna para o fluxo principal, passo 1.
 ```
+# CSU002 - Agenda Sessão
+_Feito por Henrique Costa_
+### Fluxo principal
+```
 
+```
 # CSU003 - Avaliar sessão
 _Feito por Henrique Costa_
 ### Fluxo principal
