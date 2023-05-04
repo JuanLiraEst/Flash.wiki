@@ -3,7 +3,7 @@ _Feito por Henrique Costa_
 ### Fluxo principal
 ```
 1. Ator preenche as informações sobre seus equipamentos no sistema;
-2. Sistema analisa as informações inseridas e envia um email de confirmação de cadastro de equipamento para o ator;
+2. Sistema analisa as informações inseridas e envia um e-mail de confirmação de cadastro de equipamento para o ator;
 3. Sistema armazena as informações inseridas num banco de dados;
 4. Sistema exibe mensagem de sucesso para o ator.
 ```
@@ -13,12 +13,20 @@ _Feito por Henrique Costa_
 2.2. Sistema exibe uma mensagem de erro para o ator dizendo que as informações estão inconsistentes;
 2.3. Sistema retorna para o fluxo principal, passo 1.
 ```
+
+
 # CSU002 - Agenda Sessão
-_Feito por Henrique Costa_
+_Feito por Juan Lira_
 ### Fluxo principal
 ```
+1. Ator preenche informações a respeito de como deseja que sua sessão aconteça
+2. Sistema apresenta sugestões com base na sessão descrita pelo cliente
+3. Ator escolhe com quem deseja fazer a sessão de fotos
 
 ```
+
+
+
 # CSU003 - Avaliar sessão
 _Feito por Henrique Costa_
 ### Fluxo principal
