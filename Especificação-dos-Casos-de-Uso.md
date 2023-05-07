@@ -22,9 +22,15 @@ _Feito por Juan Lira_
 1. Ator preenche informações a respeito de como deseja que sua sessão aconteça
 2. Sistema apresenta sugestões com base na sessão descrita pelo cliente
 3. Ator escolhe com quem deseja fazer a sessão de fotos
+4. Sistema exibe mensagem de sucesso, e informa que o ator deve aguardar.
 
 ```
-
+### Fluxo alternativo
+```
+2.1. Sistema verifica incoerência nos dados preenchidos.
+2.2. Sistema informa a inconsistência dos dados
+2.3. Sistema realiza retorno ao passo 1 do fluxo principal
+```
 
 
 # CSU003 - Avaliar sessão
