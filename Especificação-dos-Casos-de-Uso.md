@@ -1,4 +1,4 @@
-📌# CSU001 - Cadastrar equipamento
+# CSU001 - Cadastrar equipamento
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
@@ -15,7 +15,7 @@ _Feito por Henrique Costa_
 ```
 
 
-#📌 CSU002 - Agenda Sessão
+# CSU002 - Agenda Sessão
 _Feito por Juan Lira_
 ### Fluxo principal
 ```
@@ -33,7 +33,7 @@ _Feito por Juan Lira_
 ```
 
 
-#📌 CSU003 - Avaliar sessão
+# CSU003 - Avaliar sessão
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
@@ -47,7 +47,7 @@ _Feito por Henrique Costa_
 2.2. Sistema redirecionado ao fluxo principal do CSU002 (Agendar sessão), etapa X.
 ```
 
-#📌 CSU004 - Cancelar sessão
+# CSU004 - Cancelar sessão
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
@@ -58,7 +58,7 @@ _Feito por Henrique Costa_
 
 ```
 
-#📌 CSU005 - Feedback
+# CSU005 - Feedback
 _Feito por Pedro Henrique B L Barbieri_
 ### Fluxo principal
 ```
