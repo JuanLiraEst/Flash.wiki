@@ -1,4 +1,4 @@
-#📌 CSU001 - Cadastrar equipamento
+📌# CSU001 - Cadastrar equipamento
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
