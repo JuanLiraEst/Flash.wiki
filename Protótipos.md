@@ -3,6 +3,7 @@ Referente a todo o processo de agendamento de sessão, onde o cliente procura o 
 Feito por Juan Lira<br>
 ![Agendamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento1.png)
 ![agendamento 2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento2.png)
+![Agendamento 3](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/tela_fotografoAvalia.png)
 
 # Cancelamento de Sessão
 Trata-se do processo de cancelamento da visão por ambas as partes.<br>
