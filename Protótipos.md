@@ -1,7 +1,7 @@
 # Agendamento da Sessão
 
 Referente a todo o processo de agendamento de sessão, onde o cliente procura o fotógrafo adequado e o encaminha uma proposta de sessão. <br>
-Feito por Juan Lira<br>
+_Feito por Juan Lira_<br>
 
 **Cliente apresenta sua proposta**
 ![Agendamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento1.png)
