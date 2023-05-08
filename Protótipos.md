@@ -1,10 +1,12 @@
 # Agendamento da Sessão
-Feito por Juan Lira<br>
-Referente a todo o processo de agendamento de sessão, onde o cliente procura o fotógrafo adequado e o encaminha uma proposta de sessão. 
 
+Referente a todo o processo de agendamento de sessão, onde o cliente procura o fotógrafo adequado e o encaminha uma proposta de sessão. <br>
+Feito por Juan Lira<br>
+
+**Cliente apresenta sua proposta**
 ![Agendamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento1.png)
-![agendamento 2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento2.png)<br>
-O fotógrafo, por sua vez, confirma ou recusa o agendamento.<br>
+![agendamento 2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento2.png)
+**O fotógrafo, por sua vez, confirma ou recusa o agendamento.**
 ![Agendamento 3](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/tela_fotografoAvalia.png)
 
 # Cancelamento de Sessão
