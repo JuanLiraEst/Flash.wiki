@@ -2,16 +2,19 @@
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
-1. Ator preenche as informações sobre seus equipamentos no sistema;
-2. Sistema analisa as informações inseridas e envia um e-mail de confirmação de cadastro de equipamento para o ator;
-3. Sistema armazena as informações inseridas num banco de dados;
-4. Sistema exibe mensagem de sucesso para o ator.
+1. Fotógrafo acessa aba de perfil do usuário;
+2. Sistema exibe informações sobre o fotógrafo;
+3. Fotógrafo clica em cadastro de equipamentos;
+4. Sistema exibe campos de cadastro;
+5. Fotógrafo preenche os campos de cadastro;
+6. Sistema valida as informações inseridas;
+7. Sistema retorna a mensagem "Cadastro realizado com sucesso".
 ```
 ### Fluxo alternativo
 ```
-2.1. Sistema analisa as informações e encontra uma inconsistência nos dados inseridos;
-2.2. Sistema exibe uma mensagem de erro para o ator dizendo que as informações estão inconsistentes;
-2.3. Sistema retorna para o fluxo principal, passo 1.
+6.1. Sistema valida as informações e encontra uma inconsistência nos dados inseridos;
+6.2. Sistema exibe uma mensagem de erro para o fotógrafo dizendo que as informações estão inconsistentes;
+6.3. Sistema retorna para o fluxo principal, passo 4.
 ```
 
 
@@ -23,7 +26,6 @@ _Feito por Juan Lira_
 2. Sistema apresenta sugestões com base na sessão descrita pelo cliente
 3. Ator escolhe com quem deseja fazer a sessão de fotos
 4. Sistema exibe mensagem de sucesso, e informa que o ator deve aguardar.
-
 ```
 ### Fluxo alternativo
 ```
@@ -47,31 +49,24 @@ _Feito por Henrique Costa_
 ```
 ### Fluxo alternativo
 ```
-6.1. Ator rejeita trabalhar na sessão;
+6.1. Fotógrafo rejeita trabalhar na sessão;
 6.2. Sistema não agenda a sessão.
 ```
 
 # CSU004 - Cancelar sessão
 _Feito por Henrique Costa_
-### Fluxo principal
+### Fluxo principal - Fotógrafo
 ```
-1. Ator A opta por cancelar a sessão;
-2. Ator A informa os motivos do cancelamento;
-3. Sistema registra pedido de cancelamento;
-4. Sistema informa ator B sobre o cancelamento;
-5. Ator B informa que não houve problemas;
-6. Sistema registra ausência de problemas;
-7. Sistema informa ambos os atores sobre o cancelamento;
-8. Sistema cancela a sessão.
+1. Fotógrafo abre a aba de sessões no aplicativo;
+2. Sistema busca e exibe todas as sessões do fotógrafo;
+3. Fotógrafo acessa sessão que deseja cancelar;
+4. Sistema exibe informações da sessão;
+5. Fotógrafo clica em cancelar sessão;
+6. Sistema cancela sessão.
 ```
 ### Fluxo alternativo
 ```
-5.1. Ator B informa que houve problemas;
-5.2. Sistema armazena informações sobre o problema.
-5.3. Sistema informa ator A sobre o problema e a solução.
-5.4. Ator A concorda com a solução;
-5.5. Sistema informa ambos os atores que o problema foi resolvido;
-5.6. Sistema retorna para o passo 7 do fluxo principal.
+
 ```
 
 # CSU005 - Feedback
