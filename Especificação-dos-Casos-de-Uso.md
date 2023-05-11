@@ -37,25 +37,41 @@ _Feito por Juan Lira_
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
-1. Ator analisa a especificação da sessão;
-2. Ator aceita trabalhar na sessão;
-3. Sistema agenda a sessão.
+1. Fotógrafo abre a aba de sessões no aplicativo;
+2. Sistema busca e exibe todas as sessões do fotógrafo;
+3. Fotógrafo seleciona uma sessão pendente de avaliação;
+4. Sistema busca e exibe todas as informações sobre a sessão;
+5. Fotógrafo analisa a especificação da sessão;
+6. Fotógrafo aceita trabalhar na sessão;
+7. Sistema agenda a sessão.
 ```
 ### Fluxo alternativo
 ```
-2.1. Ator rejeita trabalhar na sessão;
-2.2. Sistema redirecionado ao fluxo principal do CSU002 (Agendar sessão), etapa X.
+6.1. Ator rejeita trabalhar na sessão;
+6.2. Sistema não agenda a sessão.
 ```
 
 # CSU004 - Cancelar sessão
 _Feito por Henrique Costa_
 ### Fluxo principal
 ```
-
+1. Ator A opta por cancelar a sessão;
+2. Ator A informa os motivos do cancelamento;
+3. Sistema registra pedido de cancelamento;
+4. Sistema informa ator B sobre o cancelamento;
+5. Ator B informa que não houve problemas;
+6. Sistema registra ausência de problemas;
+7. Sistema informa ambos os atores sobre o cancelamento;
+8. Sistema cancela a sessão.
 ```
 ### Fluxo alternativo
 ```
-
+5.1. Ator B informa que houve problemas;
+5.2. Sistema armazena informações sobre o problema.
+5.3. Sistema informa ator A sobre o problema e a solução.
+5.4. Ator A concorda com a solução;
+5.5. Sistema informa ambos os atores que o problema foi resolvido;
+5.6. Sistema retorna para o passo 7 do fluxo principal.
 ```
 
 # CSU005 - Feedback
