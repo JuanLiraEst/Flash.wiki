@@ -22,16 +22,18 @@ _Feito por Henrique Costa_
 _Feito por Juan Lira_
 ### Fluxo principal
 ```
-1. Ator preenche informações a respeito de como deseja que sua sessão aconteça
-2. Sistema apresenta sugestões com base na sessão descrita pelo cliente
-3. Ator escolhe com quem deseja fazer a sessão de fotos
-4. Sistema exibe mensagem de sucesso, e informa que o ator deve aguardar.
+1. Cliente seleciona o agendamento de sessão na página inicial
+2. Cliente preenche informações a respeito de como deseja que sua sessão aconteça
+3. Sistema faz a validação dos dados preenchidos pelo cliente
+4. Sistema apresenta sugestões com base na sessão descrita pelo cliente
+5. Cliente escolhe com quem deseja fazer a sessão de fotos
+6. Sistema exibe mensagem de sucesso, e informa que o ator deve aguardar.
 ```
 ### Fluxo alternativo
 ```
-2.1. Sistema verifica incoerência nos dados preenchidos.
-2.2. Sistema informa a inconsistência dos dados
-2.3. Sistema realiza retorno ao passo 1 do fluxo principal
+3.1. Sistema verifica incoerência nos dados preenchidos.
+3.2. Sistema informa a inconsistência dos dados
+3.3. Sistema realiza retorno ao passo 2 do fluxo principal
 ```
 
 
