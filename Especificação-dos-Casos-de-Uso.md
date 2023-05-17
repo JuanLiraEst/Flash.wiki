@@ -1,5 +1,38 @@
 # CSU001 - Cadastrar equipamento
 _Feito por Henrique Costa_
+
+<table>
+<tr>
+ <th>Ator(es)</th>
+ <td>Fotógrafo (Prestador de Serviços)</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Cadastrar os equipamentos utilizados pelo fotógrafo durante as sessões</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>O ator deve estar registrado como fotógrafo pela empresa Flash</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>O ator terá as informações sobre seus equipamentos armazenadas pela empresa Flash</td>
+</tr>
+
+<tr>
+ <th>Ponto de Inclusão</th>
+ <td>N/A</td>
+</tr>
+
+<tr>
+ <th>Ponto de Extensão</th>
+ <td>N/A</td>
+</tr>
+</table>
+
 ### Fluxo principal
 ```
 1. Fotógrafo acessa aba de perfil do usuário;
@@ -17,9 +50,42 @@ _Feito por Henrique Costa_
 6.3. Sistema retorna para o fluxo principal, passo 4.
 ```
 
-
 # CSU002 - Agenda Sessão
 _Feito por Juan Lira_
+<table>
+
+<tr>
+ <th>Ator(es)</th>
+ <td>Cliente</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Agendar/Marcar uma sessão de fotos com um fotógrafo</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>N/A</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>O ator terá uma sessão de fotos marcada com um fotógrafo</td>
+</tr>
+
+<tr>
+ <th>Ponto de Inclusão</th>
+ <td>N/A</td>
+</tr>
+
+<tr>
+ <th>Ponto de Extensão</th>
+ <td>N/A</td>
+</tr>
+
+</table>
+
 ### Fluxo principal
 ```
 1. Cliente seleciona o agendamento de sessão na página inicial
@@ -35,10 +101,42 @@ _Feito por Juan Lira_
 3.2. Sistema informa a inconsistência dos dados
 3.3. Sistema realiza retorno ao passo 2 do fluxo principal
 ```
-
-
 # CSU003 - Avaliar sessão
 _Feito por Henrique Costa_
+<table>
+
+<tr>
+ <th>Ator(es)</th>
+ <td>Fotógrafo (Prestador de serviço)</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Avaliar se a sessão poderá ser realizada por ele, dada uma especificação da sessão pelo usuário</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>Haver um interesse do usuário nos trabalhos do fotógrafo</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>O sistema recebe uma resposta do fotógrafo sobre a possibilidade de ocorrer a sessão</td>
+</tr>
+
+<tr>
+ <th>Ponto de Inclusão</th>
+ <td>N/A</td>
+</tr>
+
+<tr>
+ <th>Ponto de Extensão</th>
+ <td>N/A</td>
+</tr>
+
+</table>
+
 ### Fluxo principal
 ```
 1. Fotógrafo abre a aba de sessões no aplicativo;
@@ -57,6 +155,41 @@ _Feito por Henrique Costa_
 
 # CSU004 - Cancelar sessão
 _Feito por Henrique Costa_
+
+<table>
+
+<tr>
+ <th>Ator(es)</th>
+ <td>Cliente e Fotógrafo (Prestador de serviço)</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Viabilizar o cancelamento de uma sessão agendada entre o cliente e o fotógrafo</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>O solicitante do cancelamento deve ter uma sessão agendada para poder cancelar</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>A sessão entre o fotógrafo e o cliente estará cancelada</td>
+</tr>
+
+<tr>
+ <th>Ponto de Inclusão</th>
+ <td>N/A</td>
+</tr>
+
+<tr>
+ <th>Ponto de Extensão</th>
+ <td>N/A</td>
+</tr>
+
+</table>
+
 ### Fluxo principal - Fotógrafo
 ```
 1. Fotógrafo abre a aba de sessões no aplicativo;
@@ -78,6 +211,41 @@ _Feito por Henrique Costa_
 
 # CSU005 - Feedback
 _Feito por Pedro Henrique B L Barbieri_
+
+<table>
+
+<tr>
+ <th>Ator(es)</th>
+ <td>Cliente e Fotógrafo (Prestador de serviço)</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Realizar uma avaliação do avaliador para o avaliado. Este feedback ocorre uma vez para cada sessão</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>Deve haver uma sessão finalizada entre o avaliador e o avaliado</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>O sistema guarda a avaliação do avaliador para gerar uma nota geral, somada também com outras notas, para o avaliado</td>
+</tr>
+
+<tr>
+ <th>Ponto de Inclusão</th>
+ <td>N/A</td>
+</tr>
+
+<tr>
+ <th>Ponto de Extensão</th>
+ <td>N/A</td>
+</tr>
+
+</table>
+
 ### Fluxo principal
 ```
 1. Sistema envia um feedback para a sessão
