@@ -66,9 +66,14 @@ _Feito por Henrique Costa_
 5. Fotógrafo clica em cancelar sessão;
 6. Sistema cancela sessão.
 ```
-### Fluxo alternativo
+### Fluxo principal - Cliente
 ```
-
+1. Cliente abre a aba de sessões no aplicativo;
+2. Sistema busca e exibe todas as sessões do cliente;
+3. Cliente acessa sessão que deseja cancelar;
+4. Sistema exibe informações da sessão;
+5. Cliente clica em cancelar sessão;
+6. Sistema cancela sessão.
 ```
 
 # CSU005 - Feedback
