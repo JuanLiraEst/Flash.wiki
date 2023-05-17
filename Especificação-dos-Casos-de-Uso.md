@@ -160,7 +160,7 @@ _Feito por Henrique Costa_
 
 <tr>
  <th>Ator(es)</th>
- <td>Cliente e Fotógrafo (Prestador de serviço)</td>
+ <td>Cliente ou Fotógrafo (Prestador de serviço)</td>
 </tr>
 
 <tr>
