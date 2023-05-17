@@ -196,8 +196,10 @@ _Feito por Henrique Costa_
 2. Sistema busca e exibe todas as sessões do fotógrafo;
 3. Fotógrafo acessa sessão que deseja cancelar;
 4. Sistema exibe informações da sessão;
-5. Fotógrafo clica em cancelar sessão;
-6. Sistema cancela sessão.
+5. Fotógrafo clica em "Cancelar sessão";
+6. Sistema mostra tela de confirmação de cancelamento;
+7. Fotógrafo clica em "Confirmar cancelamento";
+8. Sistema cancela sessão.
 ```
 ### Fluxo principal - Cliente
 ```
@@ -205,8 +207,10 @@ _Feito por Henrique Costa_
 2. Sistema busca e exibe todas as sessões do cliente;
 3. Cliente acessa sessão que deseja cancelar;
 4. Sistema exibe informações da sessão;
-5. Cliente clica em cancelar sessão;
-6. Sistema cancela sessão.
+5. Cliente clica em "Cancelar sessão";
+6. Sistema mostra tela de confirmação de cancelamento;
+7. Cliente clica em "Confirmar cancelamento";
+8. Sistema cancela sessão.
 ```
 
 # CSU005 - Feedback
