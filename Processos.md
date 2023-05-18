@@ -23,6 +23,6 @@
 ***
 
 # Pagamento da sessão
-![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Fluxograma-pagamento.jpg)
+![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Diagrama-Pagamento.jpg)
 <br>Feito por Pedro H Barbieri
 
