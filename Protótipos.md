@@ -5,7 +5,7 @@ _Feito por Juan Lira_<br>
 
 **Cliente apresenta sua proposta**
 ![Agendamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento1.png)
-![agendamento 2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento2.png)
+![Agendamento2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/agendamento2.png)
 **O fotógrafo, por sua vez, confirma ou recusa o agendamento.**
 ![Agendamento 3](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/tela_fotografoAvalia.png)
 
