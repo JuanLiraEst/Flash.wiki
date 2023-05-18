@@ -1,6 +1,6 @@
 # Candidatura do fotógrafo.
-![Candidatura fotógrafo](https://github.com/JuanLiraEst/Flash/blob/main/imagens/diagramas/Candidatura.png)
-<br>Feito por Henrique Costa
+![Candidatura fotógrafo](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Candidatura-Fot%C3%B3grafo.jpg)
+<br>Feito por Pedro H Barbieri
 
 ***
 
