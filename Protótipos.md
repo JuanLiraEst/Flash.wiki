@@ -29,10 +29,6 @@ Visão do cliente sob o cancelamento do fotógrafo:
 Todo o processo de feedbaack da sessão, onde tanto o cliente quanto o fotógrafo podem avaliar<br>
 Feito por Pedro Henrique Barbieri<br>
 ![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/feedback.png)
-# Processo de solicitar pagamento
-Processo do fotógrafo finalizar a sessão do cliente<br>
-Feito por Pedro Henrique Barbieri<br>
-![Solicita_Pagamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/solicita_pagamento.png)
 # Processo pagamento
 Processo do cliente pagar a sessão<br>
 Feito por Pedro Henrique Barbieri<br>
