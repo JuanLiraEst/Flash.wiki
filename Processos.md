@@ -2,10 +2,6 @@
 ![Candidatura fotógrafo](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Candidatura-Fot%C3%B3grafo.jpg)
 <br>Feito por Pedro H Barbieri
 
-# Avalia Sessão
-![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/Avaliar-Sess%C3%A3o.jpg)
-<br>Feito por Pedro H Barbieri
-
 ***
 
 # Agendamento da sessão
