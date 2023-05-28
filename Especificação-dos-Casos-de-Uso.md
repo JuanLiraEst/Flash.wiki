@@ -66,7 +66,7 @@ _Feito por Juan Lira_
 
 <tr>
  <th>Pré-Condições</th>
- <td>N/A</td>
+ <td>Vontade do cliente em fazer uma sessão de fotos</td>
 </tr>
 
 <tr>
