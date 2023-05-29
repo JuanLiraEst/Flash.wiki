@@ -20,5 +20,5 @@
 ***
 
 ### Modelo de Projeto
- 🧵<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Dom%C3%ADnio">**Sequência dos Casos de Uso**</a><br>
+ 🧵<a href="https://github.com/JuanLiraEst/Flash/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso">**Sequência dos Casos de Uso**</a><br>
 ***
