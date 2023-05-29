@@ -11,14 +11,14 @@
 
 ***
 ### Casos de Uso
- ✏️<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Casos-de-Uso">**Diagrama**</a><br>
- 📝<a href="https://github.com/JuanLiraEst/Flash/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso">**Especificações**</a><br>
+ ✏️ <a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Casos-de-Uso">**Diagrama**</a><br>
+ 📝 <a href="https://github.com/JuanLiraEst/Flash/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso">**Especificações**</a><br>
 ***
 
 ### Diagrama de Domínio
- ✏️<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Dom%C3%ADnio">**Diagrama**</a><br>
+ ✏️ <a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Dom%C3%ADnio">**Diagrama**</a><br>
 ***
 
 ### Modelo de Projeto
- 🧵<a href="https://github.com/JuanLiraEst/Flash/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso">**Sequência dos Casos de Uso**</a><br>
+ 🧵 <a href="https://github.com/JuanLiraEst/Flash/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso">**Sequência dos Casos de Uso**</a><br>
 ***
