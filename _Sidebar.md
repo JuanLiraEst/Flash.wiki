@@ -16,5 +16,5 @@
 ***
 
 ### Diagrama de Domínio
-➡️ ✏️<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Dom%C3%ADo">**Diagrama**</a><br>
+➡️ ✏️<a href="https://github.com/JuanLiraEst/Flash/wiki/Diagrama-de-Dom%C3%ADnio">**Diagrama**</a><br>
 ***
