@@ -1,6 +1,7 @@
 ![Diagrama de Domínio](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/diagramas/dominio.png)
 
 # Classe Flash
+Armazena dados necessários para o papel de supervisor que a empresa possui.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>razao_social</td>
@@ -14,6 +15,7 @@
 </table>
 
 # Classe Agendamento
+Armazena informações do agendamento de sessão.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>id_sessao</td>
@@ -37,6 +39,7 @@
 
 
 # Classe Sessão
+Guarda detalhes da sessão.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>id_sessao</td>
@@ -54,6 +57,7 @@
 
 
 # Classe Cliente
+Mantém os dados do cliente.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>nome</td>
@@ -65,6 +69,7 @@
 
 
 # Classe Fotógrafo
+Mantém os dados do fotógrafo.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>nome</td>
@@ -79,6 +84,7 @@
 
 
 # Classe Cadastro de Equipamento
+Armazena informações a respeito do equipamento a ser usado pelo fotógrafo nas sessões.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>camera</td>
@@ -90,6 +96,7 @@
 
 
 # Classe Feedback
+Informações sobre a avaliação da sessão.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>nota</td>
@@ -101,6 +108,7 @@
 
 
 # Classe Pagamento
+Armazena dados do pagamento da sessão.
 <table>
 <tr><th>Atributo</th><th>Descrição</th></tr><tr>
 <td>id_pgto</td>
