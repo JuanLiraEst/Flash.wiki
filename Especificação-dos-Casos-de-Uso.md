@@ -93,7 +93,9 @@ _Feito por Juan Lira_
 3. Sistema faz a validação dos dados preenchidos pelo cliente
 4. Sistema apresenta sugestões com base na sessão descrita pelo cliente
 5. Cliente escolhe com quem deseja fazer a sessão de fotos
-6. Sistema exibe mensagem de sucesso, e informa que o ator deve aguardar.
+6. Sistema exibe os dados preenchidos pelo cliente
+7. Cliente confirma os dados de agendamento
+8. Sistema exibe mensagem de sucesso, e informa que o ator deve aguardar.
 ```
 ### Fluxo alternativo
 ```
