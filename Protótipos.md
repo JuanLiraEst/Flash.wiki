@@ -33,3 +33,8 @@ Feito por Pedro Henrique Barbieri<br>
 Processo do cliente pagar a sessão<br>
 Feito por Pedro Henrique Barbieri<br>
 ![Pagamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/pagamento.png)
+
+# Cadastro Equipamento
+Processo onde o fotógrafo cadastra o equipamento<br>
+Feito por Pedro Henrique Barbieri<br>
+![Cadastro-Equipamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/Cadastro-Equipamento.png)
