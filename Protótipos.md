@@ -27,14 +27,14 @@ Visão do cliente sob o cancelamento do fotógrafo:
 
 # Feedback da Sessão
 Todo o processo de feedbaack da sessão, onde tanto o cliente quanto o fotógrafo podem avaliar<br>
-Feito por Pedro Henrique Barbieri<br>
+_Feito por Pedro Henrique Barbieri_<br>
 ![Feedback](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/feedback.png)
 # Processo pagamento
 Processo do cliente pagar a sessão<br>
-Feito por Pedro Henrique Barbieri<br>
+_Feito por Pedro Henrique Barbieri_<br>
 ![Pagamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/pagamento.png)
 
 # Cadastro Equipamento
 Processo onde o fotógrafo cadastra o equipamento<br>
-Feito por Pedro Henrique Barbieri<br>
+_Feito por Pedro Henrique Barbieri_<br>
 ![Cadastro-Equipamento](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/telas/Cadastro-Equipamento.png)
