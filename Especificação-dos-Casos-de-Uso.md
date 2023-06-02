@@ -1,5 +1,5 @@
 # CSU001 - Cadastrar equipamento
-_Feito por Henrique Costa_
+_Feito por Pedro Henrique Barbieri_
 
 <table>
 <tr>
