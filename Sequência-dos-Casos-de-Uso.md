@@ -1,3 +1,11 @@
+# Agendar sessão
+_Feito por Juan Lira_
+
+Fluxo referente ao CSU002
+
+![agendamento1](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/agendaSessao1.png)
+![Agendamento2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/agendaSessao2.png)
+
 # Cancelar sessão
 _Feito por Henrique Costa_
 
