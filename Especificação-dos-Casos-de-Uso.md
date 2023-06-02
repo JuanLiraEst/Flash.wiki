@@ -104,7 +104,7 @@ _Feito por Juan Lira_
 3.3. Sistema realiza retorno ao passo 2 do fluxo principal
 ```
 # CSU003 - Avaliar sessão
-_Feito por Henrique Costa_
+_Feito por Pedro Henrique Barbieri_
 <table>
 
 <tr>
