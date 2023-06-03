@@ -23,6 +23,8 @@ Relacionado ao fluxo principal do fotógrafo no CSU004 - Cancelar sessão
 ![Tela Fotografo 2](https://github.com/JuanLiraEst/Flash/blob/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/Tela%202%20FotoCancela.png)
 
 
+# Feedback sessão
+_Pedro Henrique Barbieri_
 Relacionado ao fluxo do feedback cliente/fotógrafo CSU005 - Feedback da sessão
 
 ![Feedback 1](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/feedback-csu.png)
