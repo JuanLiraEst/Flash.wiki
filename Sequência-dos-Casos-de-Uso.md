@@ -18,7 +18,9 @@ Relacionado ao fluxo principal do cliente no CSU004 - Cancelar sessão
 
 Relacionado ao fluxo do feedback cliente/fotógrafo CSU005 - Feedback da sessão
 
-![Tela Cliente 1](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/tela-feedback.png)
+![Feedback 1](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/feedback-csu.png)
+
+![Feedback 2](https://raw.githubusercontent.com/JuanLiraEst/Flash/main/imagens/Telas%20da%20jun%C3%A7%C3%A3o%20Protot%20%2B%20CSU/feedback-csu-3.png)
 
 Relacionado ao fluxo principal do fotógrafo no CSU004 - Cancelar sessão
 
