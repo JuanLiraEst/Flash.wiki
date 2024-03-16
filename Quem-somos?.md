@@ -37,7 +37,7 @@
 ---
 <h2>Henrique Costa</h2>
 <p>
-Consultor em SAP ABAP atualmente trabalhando na Wipro do Brasil em vários projetos como Vale, Claro, Itaú e outros. Trabalho em análise, desenvolvimento e ampliação do ERP da SAP com base no requerimento do cliente, como geração de SAP Smartforms, Workflows, Module Pool, Enhancement Points e entre outros, atualmente buscando certificação em SAP BTP e no banco de dados SAP S/4 HANA Cloud. Em outros tópicos, sou certificado pela Microsoft em Microsoft Azure Fundamentals (AZ-900) e cursando Ciência da Computação no Centro Universitário FEI no 5º ciclo (3º ano).
+Consultor em SAP ABAP atualmente trabalhando na KPMG do Brasil em vários projetos como Vale, Claro, Itaú e outros. Trabalho em análise, desenvolvimento e ampliação do ERP da SAP com base no requerimento do cliente, como geração de SAP Smartforms, Workflows, Module Pool, Enhancement Points e entre outros, atualmente buscando certificação em SAP BTP e no banco de dados SAP S/4 HANA Cloud. Em outros tópicos, sou certificado pela Microsoft em Microsoft Azure Fundamentals (AZ-900) e cursando Ciência da Computação no Centro Universitário FEI no 5º ciclo (3º ano).
 </p>
 <h2>Juan Lira</h2>
 <p>
